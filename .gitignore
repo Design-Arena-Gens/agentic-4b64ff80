@@ -915,3 +915,8 @@ config/database.yml
 *.zip
 
 # ===== END =====
+
+#! Overrides for project essentials
+!package.json
+!package-lock.json
+!.eslintrc.json
